@@ -1,0 +1,3 @@
+".\Objects\main.obj" 
+TO ".\Objects\xianer" 
+PRINT(".\Listings\xianer.m51") RAMSIZE(256) 

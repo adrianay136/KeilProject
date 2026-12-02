@@ -1,0 +1,3 @@
+".\Objects\main.obj" 
+TO ".\Objects\dudu" 
+PRINT(".\Listings\dudu.m51") RAMSIZE(256) 

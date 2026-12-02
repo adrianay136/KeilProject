@@ -1,0 +1,4 @@
+".\Objects\main.obj",
+".\Objects\Delay.obj" 
+TO ".\Objects\mokuai" 
+PRINT(".\Listings\mokuai.m51") RAMSIZE(256) 

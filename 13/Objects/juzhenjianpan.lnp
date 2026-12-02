@@ -1,0 +1,6 @@
+".\Objects\main.obj",
+".\Objects\LCD1602.obj",
+".\Objects\Delay.obj",
+".\Objects\matrixkey.obj" 
+TO ".\Objects\juzhenjianpan" 
+PRINT(".\Listings\juzhenjianpan.m51") RAMSIZE(256) 

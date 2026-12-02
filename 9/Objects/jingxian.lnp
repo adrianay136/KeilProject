@@ -1,0 +1,3 @@
+".\Objects\main.obj" 
+TO ".\Objects\jingxian" 
+PRINT(".\Listings\jingxian.m51") RAMSIZE(256) 
