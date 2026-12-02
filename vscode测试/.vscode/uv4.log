@@ -1,9 +1,0 @@
-Build target 'Target 1'
-compiling main.c...
-main.c(11): warning C206: 'LCD_Init': missing function-prototype
-main.c(12): warning C206: 'Timer0_Init': missing function-prototype
-main.c(15): warning C206: 'MatrixKey': missing function-prototype
-main.c(18): warning C206: 'LCD_ShowNum': missing function-prototype
-main.c(18): error C267: 'LCD_ShowNum': requires ANSI-style prototype
-Target not created.
-Build Time Elapsed:  00:00:00
